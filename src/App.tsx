@@ -211,10 +211,10 @@ export default function App() {
         <div className="fixed top-18 left-4 sm:left-6 lg:left-10 z-10 max-w-xs sm:max-w-sm pointer-events-none">
           <div className="inline-block pointer-events-auto">
             <h1 className="font-display text-lg sm:text-2xl font-bold tracking-tight text-white leading-tight text-balance">
-              Web Developer &amp; 3D Engineer
+              Web Application Developer
             </h1>
             <p className="mt-1 text-xs sm:text-sm text-slate-300 leading-snug">
-              Drag to orbit · Tap any 3D website monolith to inspect live builds.
+              I am a web developer currently working with Contacts International, with about Two year of experience
             </p>
             <div className="mt-2.5 flex items-center gap-4 text-xs font-medium">
               <button

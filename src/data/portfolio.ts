@@ -76,7 +76,7 @@ export const DEVELOPER_PROFILE = {
   location: 'Remote Worldwide',
   headline: 'Engineering modern, mobile-first web platforms and interactive 3D experiences.',
   bio: 'I design and build production web applications across education portals, enterprise platforms, property tech, and community ecosystems—focused on responsive craft, clean architecture, and sub-second usability.',
-  email: 'roberte0283@gmail.com',
+  email: 'bilash0283@gmail.com',
 };
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
